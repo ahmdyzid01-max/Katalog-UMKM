@@ -1,0 +1,51 @@
+import type { Merchant } from '../types/merchant'
+
+export const merchants: Merchant[] = [
+  {
+    id: 1,
+    name: 'Dapur Bu Sari',
+    city: 'Yogyakarta',
+    tier: 'verified',
+    rating: 4.8,
+    is_open: true,
+    min_order: 25000,
+    promo_text: 'Diskon 10% min. belanja 50rb',
+  },
+  {
+    id: 2,
+    name: 'Keripik Singkong Maju',
+    city: 'Bantul',
+    tier: 'unggulan',
+    rating: 4.3,
+    is_open: true,
+    min_order: 0,
+  },
+  {
+    id: 3,
+    name: 'Batik Lestari',
+    city: 'Sleman',
+    tier: 'reguler',
+    rating: 3.7,
+    is_open: false,
+    min_order: 100000,
+  },
+  {
+    id: 4,
+    name: 'Kopi Lereng Merapi',
+    city: 'Sleman',
+    tier: 'verified',
+    rating: 4.6,
+    is_open: false,
+    min_order: 30000,
+    promo_text: 'Gratis ongkir area Sleman',
+  },
+  {
+    id: 5,
+    name: 'Anyaman Karya Desa',
+    city: 'Kulon Progo',
+    tier: 'unggulan',
+    rating: 4.0,
+    is_open: true,
+    min_order: 50000,
+  },
+]
