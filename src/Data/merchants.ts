@@ -3,7 +3,7 @@ import type { Merchant } from '../types/merchant'
 export const merchants: Merchant[] = [
   {
     id: 1,
-    name: 'Dapur Bu Sari',
+    name: 'Dapur Bu Tuti',
     city: 'Yogyakarta',
     tier: 'verified',
     rating: 4.8,
@@ -14,7 +14,7 @@ export const merchants: Merchant[] = [
   {
     id: 2,
     name: 'Keripik Singkong Maju',
-    city: 'Bantul',
+    city: 'Cilacau',
     tier: 'unggulan',
     rating: 4.3,
     is_open: true,
@@ -22,8 +22,8 @@ export const merchants: Merchant[] = [
   },
   {
     id: 3,
-    name: 'Batik Lestari',
-    city: 'Sleman',
+    name: 'Batik Cempaka Putih',
+    city: 'wakacau',
     tier: 'reguler',
     rating: 3.7,
     is_open: false,
@@ -31,18 +31,18 @@ export const merchants: Merchant[] = [
   },
   {
     id: 4,
-    name: 'Kopi Lereng Merapi',
+    name: 'Kopi beli satu dapat satu',
     city: 'Sleman',
     tier: 'verified',
     rating: 4.6,
     is_open: false,
     min_order: 30000,
-    promo_text: 'Gratis ongkir area Sleman',
+    promo_text: 'Gratis ongkir area Pondok IT',
   },
   {
     id: 5,
     name: 'Anyaman Karya Desa',
-    city: 'Kulon Progo',
+    city: 'Papua',
     tier: 'unggulan',
     rating: 4.0,
     is_open: true,
