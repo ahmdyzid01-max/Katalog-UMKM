@@ -1,19 +1,54 @@
-// src/App.tsx
-import ProductList from './Components/ProdukList'
-import { products } from './Data/products'
+
+import { useState } from 'react';
+
+import type { Merchant } from './types/merchants';
+
+import { initialMerchants } from './Data/Merchant';
+
+import MerchantForm from './Components/merchantForm';
+import MerchantList from './Components/merchantList';
 
 function App() {
+  const [merchants, setMerchants] =
+    useState<Merchant[]>(initialMerchants);
+
+  const handleAddMerchant = (
+    newMerchant: Omit<Merchant, 'id'>
+  ) => {
+    const merchantWithId: Merchant = {
+      ...newMerchant,
+      id: Date.now(),
+    };
+
+    setMerchants((prev) => [
+      ...prev,
+      merchantWithId,
+    ]);
+  };
+
   return (
-    <main style={{ maxWidth: '1000px', margin: '0 auto', padding: '24px 16px' }}>
-      <header>
-        <h1>Mini Katalog UMKM</h1>
-        <p>Menampilkan {products.length} produk pilihan lokal</p>
+    <main className="app-container">
+      <header className="hero-section">
+        <span className="section-label">
+          UMKM DIGITAL PLATFORM
+        </span>
+
+        <h1>Direktori Mitra UMKM</h1>
+
+        <p>
+          Temukan dan daftarkan bisnis UMKM terbaik
+          untuk berkembang bersama.
+        </p>
       </header>
 
-      {/* TODO: Render komponen ProductList dan kirimkan data products lewat props */}
-      <ProductList products={products} />
+      <MerchantForm
+        onSubmitMerchant={handleAddMerchant}
+      />
+
+      <MerchantList merchants={merchants} />
+
     </main>
-  )
+  );
 }
 
-export default App
+export default App;
